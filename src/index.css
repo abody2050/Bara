@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@200..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-amiri: "Amiri", serif;
+  --font-cairo: "Cairo", sans-serif;
+  
+  --color-ramadan-navy: #0f172a;
+  --color-ramadan-gold: #fbbf24;
+  --color-ramadan-emerald: #10b981;
+  --color-ramadan-crimson: #ef4444;
+}
+
+body {
+  @apply bg-ramadan-navy text-white font-cairo antialiased;
+  direction: rtl;
+}
+
+.ramadan-card {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-4 shadow-xl;
+}
+
+.gold-text {
+  @apply text-ramadan-gold;
+}
+
+.gold-border {
+  @apply border-ramadan-gold/30;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-ramadan-navy;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-ramadan-gold/20 rounded-full;
+}
